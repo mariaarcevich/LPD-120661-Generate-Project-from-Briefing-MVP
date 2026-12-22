@@ -4,7 +4,7 @@
 
 Live prototype: https://mariaarcevich.github.io/LPD-120661-Generate-Project-from-Briefing-MVP/
 
-The MVP of the Generate Project from Briefing agent (epic [LPD-120661](https://liferay.atlassian.net/browse/LPD-120661), initiative LPD-120660, "AI-assisted content lifecycle for marketing teams"). The person uploads one campaign document, or types a description, and the AI Assistant proposes a project in Projects (CMP) with its description, goals, tasks and subtasks. The person removes tasks or asks for changes in the chat, then creates the project, which shows first in the Projects list.
+The MVP of the Generate Project from Briefing agent (epic [LPD-120661](https://liferay.atlassian.net/browse/LPD-120661), initiative LPD-120660, "AI-assisted content lifecycle for marketing teams"). The person uploads one campaign document, or types a description, and the AI Assistant proposes a project in Projects (CMP) with its description, goals, tasks and subtasks. The person reviews the tasks one by one in a card (Add, Remove, clear subtasks, or type what to change) or adds them all, checks the summary, then creates the project, which shows first in the Projects list.
 
 Guided flows (Flows button, bottom left):
 - From the Briefing to the Project
